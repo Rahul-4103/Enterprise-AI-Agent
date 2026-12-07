@@ -1,0 +1,9 @@
+order_id,product,region,quantity,price
+101,Laptop,North,2,50000
+102,Phone,South,5,20000
+103,Tablet,East,3,15000
+104,Laptop,West,1,50000
+105,Phone,North,4,20000
+106,Tablet,South,6,15000
+107,Laptop,South,3,50000
+108,Phone,West,2,20000
